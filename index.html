@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <!-- Link to the separate CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Use Tailwind CSS for a modern, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto px-6 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold text-indigo-600">
+                <span class="text-indigo-600">IOT</span> Solutions
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="#features" class="text-gray-600 hover:text-indigo-600 transition duration-300">Features</a>
+                <a href="#solutions" class="text-gray-600 hover:text-indigo-600 transition duration-300">Solutions</a>
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">About Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-4 pt-2 shadow-inner">
+            <a href="#features" class="block py-2 text-gray-600 hover:text-indigo-600">Features</a>
+            <a href="#solutions" class="block py-2 text-gray-600 hover:text-indigo-600">Solutions</a>
+            <a href="#about" class="block py-2 text-gray-600 hover:text-indigo-600">About Us</a>
+            <a href="#contact" class="block py-2 text-gray-600 hover:text-indigo-600">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="bg-white py-20 px-6 sm:px-10 lg:px-20">
+            <div class="container mx-auto flex flex-col md:flex-row items-center">
+                <!-- Text Content -->
+                <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                        Connect Your World with Smart <span class="text-indigo-600">IOT</span> Devices
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                        Our innovative IoT solutions provide seamless integration and intelligent automation for homes and businesses.
+                    </p>
+                    <a href="#solutions" class="bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                        Explore Solutions
+                    </a>
+                </div>
+
+                <!-- Image -->
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://placehold.co/500x350/E0E7FF/5C5CFF?text=Smart+Devices" alt="IOT Devices" class="rounded-2xl shadow-xl max-w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- Placeholder Sections -->
+        <div class="container mx-auto px-6 py-12">
+            <section id="features" class="py-8">
+                <h2 class="text-3xl font-bold text-center mb-6">Key Features</h2>
+                <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <h3 class="font-bold text-xl mb-2">Real-Time Monitoring</h3>
+                        <p class="text-gray-600">Keep an eye on everything from anywhere, anytime.</p>
+                    </div>
+                    <!-- Feature Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <h3 class="font-bold text-xl mb-2">Seamless Automation</h3>
+                        <p class="text-gray-600">Automate your tasks for ultimate convenience.</p>
+                    </div>
+                    <!-- Feature Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <h3 class="font-bold text-xl mb-2">Data Analytics</h3>
+                        <p class="text-gray-600">Gain valuable insights from collected data.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 IOT Solutions. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            var mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

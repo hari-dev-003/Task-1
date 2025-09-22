@@ -1,0 +1,21 @@
+/* Custom CSS for the landing page */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+}
+
+/* Custom media query for responsiveness */
+@media (max-width: 640px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links a {
+        padding: 0.5rem 0;
+    }
+}
